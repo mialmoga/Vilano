@@ -1,0 +1,29 @@
+VILANOS
+Copyright © 2026 Brujo (github.com/mialmoga). Todos los derechos reservados.
+
+Este proyecto no es de código abierto. Que el sitio se pueda visitar no
+concede ninguna licencia sobre su código, su diseño ni sus imágenes.
+
+SÍ PUEDES
+- Entrar al sitio y jugar, gratis y sin registro.
+- Compartir el enlace.
+- Guardar, enviar y mostrar las tarjetas, las capturas y los códigos de los
+  Vilanos que te nazcan o te regalen, para uso personal y no comercial.
+
+NO PUEDES, SIN PERMISO ESCRITO
+- Copiar, modificar o redistribuir el código, completo o en partes.
+- Montar el proyecto o una versión modificada en otro sitio, tienda o app.
+- Vender o usar con fines comerciales el proyecto, sus personajes o imágenes.
+- Presentarlo como obra tuya.
+
+COMPONENTES DE TERCEROS
+three.js y las tipografías Delius y Delius Swash Caps pertenecen a sus autores
+y conservan sus propias licencias, que esta licencia no limita.
+Están en TERCEROS.txt.
+
+SIN GARANTÍA
+El proyecto se ofrece tal como está, sin garantías de ningún tipo. En la
+medida en que la ley lo permita, el autor no responde por daños derivados de
+su uso, incluida la pérdida de los datos guardados en el navegador.
+
+Para pedir permiso: github.com/mialmoga

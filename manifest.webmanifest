@@ -1,0 +1,87 @@
+{
+  "id": "/Vilanos/",
+  "name": "Vilanos",
+  "short_name": "Vilanos",
+  "description": "Animalitos de plumón que nacen de una semilla de diente de león.",
+  "lang": "es-MX",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f3e4d6",
+  "theme_color": "#cfe5e2",
+  "categories": [
+    "games",
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "iconos/icono-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "iconos/icono-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "iconos/recortable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "iconos/recortable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "iconos/silueta-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "monochrome"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "capturas/burbujas.jpg",
+      "sizes": "540x740",
+      "type": "image/jpeg",
+      "form_factor": "narrow",
+      "label": "Burbujas de jabón"
+    },
+    {
+      "src": "capturas/lluvia.jpg",
+      "sizes": "540x740",
+      "type": "image/jpeg",
+      "form_factor": "narrow",
+      "label": "Bajo la lluvia"
+    },
+    {
+      "src": "capturas/noche.jpg",
+      "sizes": "540x740",
+      "type": "image/jpeg",
+      "form_factor": "narrow",
+      "label": "De noche"
+    },
+    {
+      "src": "capturas/legendario.jpg",
+      "sizes": "540x740",
+      "type": "image/jpeg",
+      "form_factor": "narrow",
+      "label": "Un legendario"
+    },
+    {
+      "src": "portada.jpg",
+      "sizes": "1200x630",
+      "type": "image/jpeg",
+      "form_factor": "wide",
+      "label": "El coro de noche"
+    }
+  ]
+}

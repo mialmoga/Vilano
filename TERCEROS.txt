@@ -1,0 +1,11 @@
+COMPONENTES DE TERCEROS
+
+three.js r188 (carpeta lib)
+  Copyright © 2010-2026 three.js authors
+  Licencia MIT. Texto completo en lib/LICENSE-three.txt
+  https://threejs.org
+
+Delius y Delius Swash Caps (carpeta letras)
+  Copyright © 2010, 2011 Natalia Raices; © 2011 Igino Marini
+  SIL Open Font License 1.1. Texto completo en letras/LICENSE-delius.txt y
+  letras/LICENSE-delius-swash-caps.txt
