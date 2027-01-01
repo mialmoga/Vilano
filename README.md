@@ -21,6 +21,7 @@ De una semilla de diente de león nace un animalito de plumón, distinto cada ve
 - **Cuidan un huerto** donde las gomitas se siembran y se cruzan.
 - **Se visten** con lentes y gorritos.
 - **Se regalan** en una tarjeta con ventana holográfica.
+- **Viajan** de visita a [Monster Noises](https://github.com/mialmoga/Mono) y regresan con una maquinita, un recuerdo y un sello.
 
 Aquí nadie pasa hambre, se enferma ni se muere.
 
@@ -33,6 +34,7 @@ Aquí nadie pasa hambre, se enferma ni se muere.
 | Pellizcar | Acerca hacia donde pellizcas |
 | Deslizar dos dedos a los lados | Gira, aunque estés encima de él |
 | Deslizar dos dedos arriba o abajo | Recorre la vista |
+| Tocar su maquinita, si ya viajó | Se pone a jugar o la suelta |
 | Doble toque al pasto | Saca la tierrita del huerto |
 | Tocar el arito de abajo | Saca o guarda el soplador de burbujas |
 | Dejar el dedo en el arito, o soplarle al micrófono | Hace burbujas |
