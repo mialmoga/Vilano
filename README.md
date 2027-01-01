@@ -29,9 +29,9 @@ Aquí nadie pasa hambre, se enferma ni se muere.
 | Gesto | Qué hace |
 |---|---|
 | Un dedo sobre él | Lo acaricia |
-| Un dedo fuera de él | Gira la vista |
+| Un dedo fuera de él | Gira la vista. Muy de cerca, desde las orillas de la pantalla |
 | Pellizcar | Acerca hacia donde pellizcas |
-| Deslizar dos dedos a los lados | Gira, aunque estés muy cerca |
+| Deslizar dos dedos a los lados | Gira, aunque estés encima de él |
 | Deslizar dos dedos arriba o abajo | Recorre la vista |
 | Doble toque al pasto | Saca la tierrita del huerto |
 | Tocar el arito de abajo | Saca o guarda el soplador de burbujas |
