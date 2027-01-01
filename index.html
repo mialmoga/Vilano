@@ -1959,7 +1959,7 @@ function paso(dt){
     if(k>=1&&pend){semilla.visible=false;suelta(semilla.position,6,.6,.09);brota(false)}}
   else semilla.visible=false;
   let tq=0;toques.forEach((q,i)=>{tq=Math.max(tq,q.s);q.s=punt.toca&&i===iT?q.s:Math.max(0,q.s-dt*1.6*(.4+q.s));uT.array[i].set(q.p.x,q.p.y,q.p.z,q.s*q.s*(3-2*q.s));uTd.array[i].set(q.d.x,q.d.y,q.d.z,0)});uTq.value=tq;
-  comidaMundo(dt,t);lluvia(dt,t);uChM.value=chV;huerto(dt,t);acomodaCam(dt);jabones(dt,t);if(ritual)baile(dt,t);
+  comidaMundo(dt,t);lluvia(dt,t);uChM.value=chV;huerto(dt,t);acomodaCam(dt);if(ritual)baile(dt,t);
   for(const r of[...rigs])if(!r.estudio)con(r,()=>vive(dt,t));S.ronronea(ronr);ronr=0;
   noche(dt,t);for(const r of rigs)if(!r.estudio)con(r,()=>farolito(t));halos(dt,t);burbujas(dt,t);estrellitas(dt,t);if(pideT&&!ritual&&vivoYa()&&A.esponja.x>.95){const c=pideT;pideT=null;if(Genoma.codigo(gen)===c)abreTarjeta()}if(cita&&!ritual&&vivoYa()){const q=cita;cita=null;if(Genoma.codigo(gen)===q.c)aBailar(q.g)}
   const ancM=ritual?ancT:Math.max(ancT,huAn);if(Math.abs(anc-ancM)>.002){const a=lejos();anc+=(ancM-anc)*Math.min(1,dt*1.6);const q=lejos();cam.position.sub(orb.target).multiplyScalar(q/a).add(orb.target);orb.maxDistance=q*1.15}
@@ -1969,7 +1969,7 @@ function paso(dt){
   desv+=(desvT-desv)*Math.min(1,dt*7);const w=lienzo.clientWidth,h=lienzo.clientHeight,an=w>=760;if(Math.abs(desv)>.002)cam.setViewOffset(w,h,an?desv*195:0,an?0:desv*h*.25,w,h);else if(cam.view)cam.clearViewOffset();
   // al acercarte, la vista sube sola a la carita
   if(vivo){const di=cam.position.distanceTo(orb.target),k=ss(orb.maxDistance*.75,orb.minDistance*1.1,di),dy=(mz(baseY+(ritual?.coro&&ritual.cods.length>2?.72:0),vivo.m.ojo[1]*sitio.esc,k)+PAN.y-orb.target.y)*Math.min(1,dt*6),dx=(mz(.05+(anc-3.35)*.09,sitio.x,ritual?0:k)+PAN.x-orb.target.x)*Math.min(1,dt*6),dz=(PAN.z-orb.target.z)*Math.min(1,dt*6);orb.target.z+=dz;cam.position.z+=dz;if(ritual)PAN.multiplyScalar(1-Math.min(1,dt*2));else if(!G2)limitaPan();orb.target.y+=dy;cam.position.y+=dy;orb.target.x+=dx;cam.position.x+=dx}
-  orb.update()}
+  orb.update();cam.updateMatrixWorld();jabones(dt,t)}
 // entre más sean, menos pelitos le tocan a cada uno, pero más gruesos
 function reparte(){const c=vivos(),f=[1,1,.62,.5,.42][c.length]*nivel,N=cuantas();for(const r of c){const v=de(r,'vivo'),n=Math.max(1,Math.min(v.d.n,Math.floor(N*f)));r.plumon.geometry.instanceCount=n;r.U.ancho.value=Math.sqrt(N/n)*(innerWidth<700?1.12:1)*de(r,'sitio').esc}oMusgo.geometry.instanceCount=Math.floor(musgo.n*nivel)}
 let ritmo=16.7,antes=0,salta=false,tLimpia=0;
